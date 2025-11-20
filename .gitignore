@@ -1,0 +1,57 @@
+llm_client
+llm_server
+
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# === Django ===
+*.log
+*.pot
+*.pyc
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+static/
+
+# Django local settings
+.settings-env
+.env
+.env.* 
+*.local
+*.secret
+
+# === Virtual Environments ===
+venv/
+env/
+.venv/
+
+# === pipenv / poetry ===
+Pipfile.lock
+poetry.lock
+
+# === IDEs ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
+
+manage.py
+
+# === Migrations (optional, keep if you want to track migrations) ===
+# Uncomment if you prefer NOT to track migration history:
+# */migrations/*__pycache__/
+# */migrations/*
